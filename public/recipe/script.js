@@ -59,7 +59,7 @@ function renderRecipes(recipes) {
       <div class="recipe-card-body">
         <h3>${recipe.name || recipe.title || "Recipe"}</h3>
         <p>${(recipe.instructions || recipe.description || "").slice(0, 80)}...</p>
-        ${recipe.tags ? `<div class="tags">${recipe.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>` : ""}
+        ${recipe.tags ? `<div class="recipe-info-meta">${recipe.tags.map(t => `<span class="recipe-tag">${t}</span>`).join("")}</div>` : ""}
         <button class="view-btn">View Recipe</button>
       </div>
     </div>
